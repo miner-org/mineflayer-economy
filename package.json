@@ -1,0 +1,24 @@
+{
+  "name": "@miner-org/mineflayer-economy",
+  "version": "0.0.1",
+  "description": "The mineflayer plugin for the bot economy server",
+  "main": "index.js",
+  "scripts": {
+    "git-update": "git add . && git commit -m \"my butt hurts\" && git push",
+    "npm-publish-patch": "npm version patch && npm publish --access public && git push origin main --tags",
+    "npm-publish-minor": "npm version minor && npm publish --access public && git push origin main --tags",
+    "npm-publish-major": "npm version major && npm publish --access public && git push origin main --tags",
+    "update-all-patch": "npm run git-update && npm run npm-publish-patch",
+    "update-all-minor": "npm run git-update && npm run npm-publish-minor",
+    "update-all-major": "npm run git-update && npm run npm-publish-major"
+  },
+  "keywords": [],
+  "author": "Ash",
+  "license": "ISC",
+  "dependencies": {
+    "ws": "^8.21.3"
+  },
+  "devDependencies": {
+    "mineflayer": "^4.39.0"
+  }
+}
